@@ -22,10 +22,10 @@
         "type": "all"
     },
     {
-        "name": "Al Jazeera HD",
-        "id": "aljazeerahd",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
-        "url": "https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8",
+        "name": "France24 english HD",
+        "id": "france24englishhd",
+        "logo": "https://static.epg.best/uk/france24.uk.png",
+        "url": "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8",
         "categories": [
             "news"
         ],
@@ -33,14 +33,25 @@
         "type": "all"
     },
     {
-        "name": "Wan Luo TV",
-        "id": "WanLuoTV.ug",
-        "logo": "https://i.imgur.com/4PUUp3E.png",
-        "url": "https://stream.hydeinnovations.com/luotv-flussonic/index.m3u8",
+        "name": "euronews. it HD",
+        "id": "euronewsithd",
+        "logo": "https://static.epg.best/it/euronews.it.png",
+        "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8",
         "categories": [
             "news"
         ],
-        "country": "UG",
+        "country": "",
+        "type": "all"
+    },
+    {
+        "name": "7info",
+        "id": "7info",
+        "logo": "https://i.imgur.com/jcl1nNR.png",
+        "url": "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8",
+        "categories": [
+            "news"
+        ],
+        "country": "",
         "type": "all"
     },
     {
@@ -242,6 +253,28 @@
         "type": "all"
     },
     {
+        "name": "Al Jazeera HD",
+        "id": "aljazeerahd",
+        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "url": "https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8",
+        "categories": [
+            "news"
+        ],
+        "country": "",
+        "type": "all"
+    },
+    {
+        "name": "Wan Luo TV",
+        "id": "WanLuoTV.ug",
+        "logo": "https://i.imgur.com/4PUUp3E.png",
+        "url": "https://stream.hydeinnovations.com/luotv-flussonic/index.m3u8",
+        "categories": [
+            "news"
+        ],
+        "country": "UG",
+        "type": "all"
+    },
+    {
         "name": "BBS TV",
         "id": "BBSTV.ug",
         "logo": "https://i.imgur.com/Hub1AXv.png",
@@ -283,39 +316,6 @@
             "news"
         ],
         "country": "UG",
-        "type": "all"
-    },
-    {
-        "name": "France24 english HD",
-        "id": "france24englishhd",
-        "logo": "https://static.epg.best/uk/france24.uk.png",
-        "url": "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8",
-        "categories": [
-            "news"
-        ],
-        "country": "",
-        "type": "all"
-    },
-    {
-        "name": "euronews. it HD",
-        "id": "euronewsithd",
-        "logo": "https://static.epg.best/it/euronews.it.png",
-        "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8",
-        "categories": [
-            "news"
-        ],
-        "country": "",
-        "type": "all"
-    },
-    {
-        "name": "7info",
-        "id": "7info",
-        "logo": "https://i.imgur.com/jcl1nNR.png",
-        "url": "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8",
-        "categories": [
-            "news"
-        ],
-        "country": "",
         "type": "all"
     }
 ]
