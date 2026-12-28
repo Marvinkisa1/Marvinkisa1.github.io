@@ -77,6 +77,17 @@
         "type": "all"
     },
     {
+        "name": "Al Jazeera HD",
+        "id": "aljazeerahd",
+        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "url": "https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8",
+        "categories": [
+            "news"
+        ],
+        "country": "",
+        "type": "all"
+    },
+    {
         "name": "S Info HD",
         "id": "SInfoHD.rt",
         "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
@@ -92,61 +103,6 @@
         "id": "i24news",
         "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/330px-LOGO_i24NEWS.png",
         "url": "https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8",
-        "categories": [
-            "news"
-        ],
-        "country": "",
-        "type": "all"
-    },
-    {
-        "name": "France24 spanish HD",
-        "id": "france24spanishhd",
-        "logo": "https://picserve.netplus.ch/channels/france24.png",
-        "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8",
-        "categories": [
-            "news"
-        ],
-        "country": "",
-        "type": "all"
-    },
-    {
-        "name": "Wan Luo TV",
-        "id": "WanLuoTV.ug",
-        "logo": "https://i.imgur.com/4PUUp3E.png",
-        "url": "https://stream.hydeinnovations.com/luotv-flussonic/index.m3u8",
-        "categories": [
-            "news"
-        ],
-        "country": "UG",
-        "type": "all"
-    },
-    {
-        "name": "C NEWS (EUROPE) HD",
-        "id": "CNEWSEUROPEHD.bb",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
-        "url": "https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8",
-        "categories": [
-            "news"
-        ],
-        "country": "BB",
-        "type": "all"
-    },
-    {
-        "name": "T HABER",
-        "id": "THABER.tr",
-        "logo": "https://cdn-i.pr.trt.com.tr/trtportal/17776801_0-0-296-174.png",
-        "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
-        "categories": [
-            "news"
-        ],
-        "country": "TR",
-        "type": "all"
-    },
-    {
-        "name": "Al Jazeera HD",
-        "id": "aljazeerahd",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
-        "url": "https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8",
         "categories": [
             "news"
         ],
@@ -250,6 +206,72 @@
             "news"
         ],
         "country": "",
+        "type": "all"
+    },
+    {
+        "name": "C NEWS (EUROPE) HD",
+        "id": "CNEWSEUROPEHD.bb",
+        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "url": "https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8",
+        "categories": [
+            "news"
+        ],
+        "country": "BB",
+        "type": "all"
+    },
+    {
+        "name": "T HABER",
+        "id": "THABER.tr",
+        "logo": "https://cdn-i.pr.trt.com.tr/trtportal/17776801_0-0-296-174.png",
+        "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
+        "categories": [
+            "news"
+        ],
+        "country": "TR",
+        "type": "all"
+    },
+    {
+        "name": "France24 spanish HD",
+        "id": "france24spanishhd",
+        "logo": "https://picserve.netplus.ch/channels/france24.png",
+        "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8",
+        "categories": [
+            "news"
+        ],
+        "country": "",
+        "type": "all"
+    },
+    {
+        "name": "Wan Luo TV",
+        "id": "WanLuoTV.ug",
+        "logo": "https://i.imgur.com/4PUUp3E.png",
+        "url": "https://stream.hydeinnovations.com/luotv-flussonic/index.m3u8",
+        "categories": [
+            "news"
+        ],
+        "country": "UG",
+        "type": "all"
+    },
+    {
+        "name": "M2. HD",
+        "id": "M2HD.bf",
+        "logo": "https://www.bfmtv.com/assets/v29/images/bfm2_direct_logo.bfd86ff55d6f8abea0d6bf696cc89388.svg",
+        "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM2/index.m3u8",
+        "categories": [
+            "news"
+        ],
+        "country": "BF",
+        "type": "all"
+    },
+    {
+        "name": "CH&CO",
+        "id": "CHCO.te",
+        "logo": "https://freebox.cdn.scw.iliad.fr/medium_logo_TECH_and_Co_fondblanc_freebox_1000x1000_dbcd77195a.png",
+        "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?start=LIVE&end=END",
+        "categories": [
+            "news"
+        ],
+        "country": "TE",
         "type": "all"
     }
 ]
